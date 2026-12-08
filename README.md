@@ -30,6 +30,7 @@ code does not have:
 - 🗂️ **a run history**
 - 🎯 **tools to choose between and repair results**
 - 📸 **several photos of one object** for a truer shape
+- 🔒 **kept current**, checked against published security advisories
 
 Everything runs on one computer. Nothing is uploaded, and there is no cloud service or telemetry.
 
@@ -54,6 +55,12 @@ Everything runs on one computer. Nothing is uploaded, and there is no cloud serv
 - **Live panel.** Processor, graphics card, memory and disk activity, each with a ten-minute chart.
 - **Run history** with model pictures and a restorable trash.
 - **Reproducible.** Every run records its seed and full settings.
+- **Kept current.** Every library is checked against published security advisories and updated wherever a fix
+  fits the GPU stack; a new release is installed only once it is a week old. Last pass: December 2026 (the web
+  interface, the image and vision libraries and PyTorch).
+- **No non-commercial parts.** Nothing licensed for non-commercial use only is installed or run: the generation
+  code and models are under MIT, Apache-2.0 and BSD licences and Meta's DINOv3 licence, and NVIDIA's CUDA libraries
+  under NVIDIA's own licences; none of them limits commercial use.
 
 ## Screenshots
 
